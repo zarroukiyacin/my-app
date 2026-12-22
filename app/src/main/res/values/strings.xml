@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Heure Rouge</string>
+    <string name="clock_content_description">Heure actuelle : %1$s</string>
+    <string name="action_toggle_format_24h">24H</string>
+    <string name="action_toggle_format_12h">12H</string>
+    <string name="action_toggle_format_desc">Basculer entre le format 24 heures et 12 heures</string>
+    <string name="action_toggle_seconds">SEC</string>
+    <string name="action_toggle_seconds_desc">Afficher ou masquer les secondes</string>
+    <string name="action_keep_screen_on">Écran actif</string>
+    <string name="action_keep_screen_on_desc">Maintenir l\'écran allumé</string>
+    <string name="controls_hint">Toucher pour masquer</string>
+    <string name="am_label">AM</string>
+    <string name="pm_label">PM</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Heure Rouge",
+  "description": "Une horloge minimaliste et lisible affichant l'heure en direct sur un écran rouge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
